@@ -94,7 +94,7 @@ h4{font-size:1.05rem;line-height:1.4;font-weight:650}
 .project{margin-top:clamp(44px,6vw,80px)}
 .project-text{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px clamp(24px,4vw,48px)}
 .project-text p{margin:8px 0 16px;color:var(--soft);max-width:48ch}
-.project-shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px clamp(24px,4vw,48px);margin-top:28px}
+.project-shots{display:grid;align-items:start;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px clamp(24px,4vw,48px);margin-top:28px}
 .project-single{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px clamp(24px,4vw,48px)}
 .project-single .project-text,.project-single .project-shots{grid-template-columns:minmax(0,1fr);align-content:start}
 .project-single .project-shots{margin-top:0}
@@ -102,7 +102,6 @@ h4{font-size:1.05rem;line-height:1.4;font-weight:650}
 .shot img{width:100%}
 .shot:hover{outline:2px solid var(--accent);outline-offset:3px}
 .shot:focus-visible{outline:3px solid var(--call)}
-.project-shots .shot img{aspect-ratio:16/9;object-fit:contain;object-position:top}
 figcaption{margin-top:10px;font-size:.95rem;color:var(--soft)}
 
 /* Experience */
