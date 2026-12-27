@@ -1,4 +1,4 @@
-import { awards, awardNote, certifications, education, skills } from "../data/portfolioData";
+import { awards, awardNote, certifications, education } from "../data/portfolioData";
 
 function Credentials({ onEnlarge }) {
   return (
@@ -62,15 +62,6 @@ function Credentials({ onEnlarge }) {
           </ul>
         </div>
       </div>
-
-      <dl className="skills">
-        {skills.map((group) => (
-          <div key={group.title}>
-            <dt>{group.title}</dt>
-            {group.items.map((item) => <dd key={item}>{item}</dd>)}
-          </div>
-        ))}
-      </dl>
     </section>
   );
 }

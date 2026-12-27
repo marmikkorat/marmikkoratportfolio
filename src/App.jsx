@@ -1,9 +1,9 @@
 import { useState } from "react";
 import Header from "./components/Header";
 import Hero from "./components/Hero";
-import CareerModule from "./components/CareerModule";
-import Career from "./components/Career";
-import Dashboards from "./components/Dashboards";
+import Projects from "./components/Projects";
+import Experience from "./components/Experience";
+import Stack from "./components/Stack";
 import Credentials from "./components/Credentials";
 import Contact from "./components/Contact";
 import Lightbox from "./components/Lightbox";
@@ -18,9 +18,9 @@ function App() {
 
       <main>
         <Hero />
-        <CareerModule />
-        <Career />
-        <Dashboards onEnlarge={setEnlarged} />
+        <Projects onEnlarge={setEnlarged} />
+        <Experience />
+        <Stack />
         <Credentials onEnlarge={setEnlarged} />
         <Contact />
       </main>

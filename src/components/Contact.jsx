@@ -4,7 +4,7 @@ function Contact() {
   return (
     <footer className="contact" id="contact">
       <div className="wrap">
-        <h2>Talk to me about running or building a module line</h2>
+        <h2>Have a production line that needs better numbers? Get in touch.</h2>
 
         <a className="contact-email" href={`mailto:${profile.email}`}>{profile.email}</a>
 

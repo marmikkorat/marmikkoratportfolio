@@ -23,7 +23,7 @@ function Resume() {
         </p>
       </header>
 
-      <p className="intro">{profile.intro}</p>
+      <p className="intro">{profile.resumeIntro}</p>
 
       <h2>Experience</h2>
       {experience.map((job) => (
