@@ -1,0 +1,16 @@
+@page{size:A4;margin:15mm 17mm}
+*{box-sizing:border-box}
+body{margin:0;color:#0c1330;font:10pt/1.42 Archivo,Arial,sans-serif}
+main{max-width:176mm;margin:0 auto}
+h1,h2,h3,p,ul{margin:0;padding:0}
+h1{font-size:25pt;line-height:1.1;font-weight:700;letter-spacing:-.02em}
+h2{margin:15pt 0 6pt;padding-bottom:3pt;border-bottom:1.5pt solid #1a36b0;font-size:12.5pt;color:#1a36b0;break-after:avoid}
+h3{display:flex;justify-content:space-between;gap:12pt;font-size:10.5pt;margin-bottom:2pt;break-after:avoid}
+h3 span{font-weight:400;white-space:nowrap}
+article{margin-bottom:8pt;break-inside:avoid}
+ul{padding-left:12pt}
+li{margin-bottom:1.5pt;break-inside:avoid}
+a{color:inherit}
+.contact{display:flex;flex-wrap:wrap;gap:2pt 16pt;margin-top:5pt}
+.intro{margin-top:11pt}
+@media screen{main{padding:24px 16px}}

@@ -1,31 +1,31 @@
-import Navbar from "./components/Navbar";
+import { useState } from "react";
+import Header from "./components/Header";
 import Hero from "./components/Hero";
-import About from "./components/About";
-import Experience from "./components/Experience";
-import Skills from "./components/Skills";
-import Projects from "./components/Projects";
-import Achievements from "./components/Achievements";
-import Certificates from "./components/Certificates";
+import CareerModule from "./components/CareerModule";
+import Career from "./components/Career";
+import Dashboards from "./components/Dashboards";
+import Credentials from "./components/Credentials";
 import Contact from "./components/Contact";
-import Footer from "./components/Footer";
+import Lightbox from "./components/Lightbox";
 
 function App() {
+  // The image shown full size: { src, alt } or null.
+  const [enlarged, setEnlarged] = useState(null);
+
   return (
     <>
-      <Navbar />
+      <Header />
 
       <main>
         <Hero />
-        <About />
-        <Experience />
-        <Skills />
-        <Projects />
-        <Achievements />
-        <Certificates />
+        <CareerModule />
+        <Career />
+        <Dashboards onEnlarge={setEnlarged} />
+        <Credentials onEnlarge={setEnlarged} />
         <Contact />
       </main>
 
-      <Footer />
+      <Lightbox image={enlarged} onClose={() => setEnlarged(null)} />
     </>
   );
 }

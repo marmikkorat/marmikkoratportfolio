@@ -1,48 +1,22 @@
-import { HiOutlineMail, HiOutlinePhone } from "react-icons/hi";
-import { FaLinkedin } from "react-icons/fa";
-import Card from "./common/Card";
-import Button from "./common/Button";
-import Reveal from "./common/Reveal";
 import { profile } from "../data/portfolioData";
 
 function Contact() {
   return (
-    <section id="contact" className="contact">
-      <div className="container">
-        <Reveal>
-          <Card className="contact-card">
-            <h2>Let's Connect</h2>
+    <footer className="contact" id="contact">
+      <div className="wrap">
+        <h2>Talk to me about running or building a module line</h2>
 
-            <p>
-              Open to conversations on manufacturing leadership, operational
-              excellence and gigawatt-scale solar manufacturing opportunities.
-              Feel free to reach out.
-            </p>
+        <a className="contact-email" href={`mailto:${profile.email}`}>{profile.email}</a>
 
-            <div className="contact-buttons">
-              <Button href={`mailto:${profile.email}`} variant="primary">
-                <HiOutlineMail size={20} />
-                Email Me
-              </Button>
+        <ul className="contact-links">
+          <li><a href={`tel:${profile.phone.replace(/\s/g, "")}`}>{profile.phone}</a></li>
+          <li><a href={profile.linkedin} target="_blank" rel="noreferrer">LinkedIn</a></li>
+          <li><a href={profile.resume} target="_blank" rel="noreferrer">Resume (PDF)</a></li>
+        </ul>
 
-              <Button href={`tel:${profile.phone}`} variant="outline">
-                <HiOutlinePhone size={20} />
-                Call
-              </Button>
-
-              <Button
-                href={profile.linkedin}
-                target="_blank"
-                variant="outline"
-              >
-                <FaLinkedin size={20} />
-                LinkedIn
-              </Button>
-            </div>
-          </Card>
-        </Reveal>
+        <p className="copyright">© {new Date().getFullYear()} {profile.name}, {profile.location}</p>
       </div>
-    </section>
+    </footer>
   );
 }
 
