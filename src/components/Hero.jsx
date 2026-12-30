@@ -1,80 +1,30 @@
-import { profile, stats } from "../data/portfolioData";
-import Button from "./common/Button";
-import StatCard from "./common/StatCard";
+import { profile } from "../data/portfolioData";
+import Notebook from "./Notebook";
 
 function Hero() {
   return (
-    <section id="hero" className="hero">
-      <div className="hero-blur hero-blur-left"></div>
-      <div className="hero-blur hero-blur-right"></div>
+    <section className="hero wrap" id="top">
+      <div className="hero-text">
+        <img
+          className="hero-photo"
+          src={profile.photo}
+          alt={profile.name}
+          width="662"
+          height="933"
+          fetchPriority="high"
+        />
+        <h1>{profile.headline}</h1>
+        <p className="lead">{profile.intro}</p>
 
-      <div className="container hero-container">
-        <div className="hero-left hero-enter-left">
-          <div className="hero-tag">
-            Manufacturing Operations Leader
-          </div>
-
-          <h1>{profile.name}</h1>
-
-          <h2 className="hero-role">
-            {profile.designation}
-          </h2>
-
-          <p className="hero-headline">
-            {profile.headline}
-          </p>
-
-          <div className="hero-summary">
-            {profile.summary.map((item, index) => (
-              <p key={index}>{item}</p>
-            ))}
-          </div>
-
-          <div className="hero-buttons">
-            <Button
-              href={profile.resume}
-              target="_blank"
-              variant="primary"
-            >
-              Download Resume
-            </Button>
-
-            <Button
-              href={profile.linkedin}
-              target="_blank"
-              variant="outline"
-            >
-              LinkedIn
-            </Button>
-          </div>
-        </div>
-
-        <div className="hero-right hero-enter-right">
-          <div className="hero-image float">
-            <img
-              src={profile.image}
-              alt={profile.name}
-              width="441"
-              height="622"
-              loading="eager"
-              fetchpriority="high"
-              decoding="async"
-            />
-          </div>
+        <div className="actions">
+          <a className="button" href="#projects">See projects</a>
+          <a className="button button-quiet" href={profile.resume} target="_blank" rel="noreferrer">
+            Resume (PDF)
+          </a>
         </div>
       </div>
 
-      <div className="container">
-        <div className="hero-stats">
-          {stats.map((item) => (
-            <StatCard
-              key={item.label}
-              value={item.value}
-              label={item.label}
-            />
-          ))}
-        </div>
-      </div>
+      <Notebook />
     </section>
   );
 }

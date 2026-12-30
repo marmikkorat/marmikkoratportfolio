@@ -1,268 +1,250 @@
-// Images
-import profileImage from "../assets/images/Marmik Photo.webp";
-import dashboardImage from "../assets/images/MIS Dashboard.webp";
-import rGradeImage1 from "../assets/images/R Grade Dashboard.webp";
-import rGradeImage2 from "../assets/images/R Grade Dashboard 2.webp";
-import ctmImage1 from "../assets/images/CTM Dashboard.webp";
-import ctmImage2 from "../assets/images/CTM Dashboard 2.webp";
+// All the words, dates and images on the site and the resume live in this file.
 
-import certIMS from "../assets/certificates/ims-9001-lead-auditor.webp";
+import photo from "../assets/images/marmik-korat.webp";
+import misDashboard from "../assets/images/mis-dashboard.webp";
+import rGrade1 from "../assets/images/r-grade-dashboard.webp";
+import rGrade2 from "../assets/images/r-grade-dashboard-2.webp";
+import ctm1 from "../assets/images/ctm-dashboard.webp";
+import ctm2 from "../assets/images/ctm-dashboard-2.webp";
+
+import certLeadAuditor from "../assets/certificates/ims-9001-lead-auditor.webp";
 import certSixSigma from "../assets/certificates/six-sigma-green-belt.webp";
 import certInternalAuditor from "../assets/certificates/internal-ims-auditor.webp";
 
-import achGreenUrja from "../assets/achievements/green-urja-award-2025.webp";
-import achGoldenAward from "../assets/achievements/nqcfi-golden-award-2019.webp";
-
-// ----------------------------
-// PROFILE
-// ----------------------------
+import awardGreenUrja from "../assets/achievements/green-urja-award-2025.webp";
+import awardGreenUrjaThumb from "../assets/achievements/green-urja-award-2025-thumb.webp";
+import awardNqcfi from "../assets/achievements/nqcfi-golden-award-2019.webp";
+import awardNqcfiTeam from "../assets/achievements/nqcfi-2019-team.webp";
 
 export const profile = {
   name: "Marmik Korat",
-
-  designation: "Manufacturing Operations Leader",
-
-  headline:
-    "Driving Operational Excellence, Lean Manufacturing and Gigawatt-Scale Solar Manufacturing Operations.",
-
-  summary: [
-    "A competent manufacturing professional with 10 years of experience specializing in strategic planning, operational excellence and manufacturing leadership.",
-
-    "Comprehensive knowledge of solar module manufacturing processes including greenfield projects, commissioning, production ramp up, Lean Manufacturing, Quality Systems and Data Analytics.",
-
-    "Experienced in leading large manufacturing teams, improving productivity, optimizing cost and implementing sustainable operational improvements."
-  ],
-
-  about:
-    "I am a manufacturing operations leader with 10 years of experience in the solar module manufacturing industry, currently overseeing a 1.2 GW production line at ACME Solar while contributing to a 3 GW expansion project. My career has been built across every level, from a Graduate Engineer Trainee commissioning a 1.2 GW line, to a Manager driving strategy for gigawatt scale operations.",
-
-  image: profileImage,
-
+  title: "Manufacturing operations leader",
+  headline: "I run solar production lines and build the dashboards that track them.",
+  intro:
+    "I build production analytics in Python, Dash and Power BI. I also manage the work they measure: a 1.2 GW solar module line at ACME Solar, after ten years in module manufacturing.",
+  resumeIntro:
+    "I manage operations on a 1.2 GW line at ACME Solar and contribute to a 3 GW expansion. I started as a graduate trainee in 2016, installing a gigawatt-scale line, and have worked at every level since. I also build production dashboards in Python, Dash and Power BI.",
+  photo,
   email: "marmikkorat@gmail.com",
-
   phone: "+91 96244 62184",
-
   location: "India",
-
   linkedin: "https://www.linkedin.com/in/marmik-korat",
-
   resume: `${import.meta.env.BASE_URL}marmik-korat-resume.pdf`
 };
 
-// ----------------------------
-// HERO STATISTICS
-// ----------------------------
-
-export const stats = [
-  { value: "10+", label: "Years of Experience" },
-  { value: "2.5 GW", label: "Manufacturing Capacity Led" },
-  { value: "550+", label: "Team Members Led" }
-];
-
-// ----------------------------
-// EXPERIENCE
-// ----------------------------
-
+// Newest first. `start` and `end` are "YYYY-MM"; leave `end` null for the
+// current job. They drive the month counts in the notebook, so each month
+// should belong to one job. `period` is the text people read.
 export const experience = [
   {
+    id: "manager",
     role: "Manager",
     company: "ACME Solar",
-    period: "Sep 2025 – Present",
+    period: "Sep 2025 – present",
+    start: "2025-09",
+    end: null,
+    line: { gw: 1.2, label: "1.2 GW", note: "line in operation" },
     points: [
-      "Overseeing operations of a 1.2 GW solar module manufacturing line, ensuring optimal performance and production targets.",
-      "Dedicatedly contributing from an operations standpoint to the 3 GW module line expansion project.",
-      "Working on the automation, digitization and capacity expansion projects to enhance output and operational efficiency."
+      "Oversee operations of a 1.2 GW solar module line, accountable for performance and production targets.",
+      "Contribute the operations view to the 3 GW module line expansion project.",
+      "Work on automation, digitization and capacity projects that raise output and efficiency."
     ]
   },
   {
+    id: "associate-manager",
     role: "Associate Manager",
     company: "Adani Solar",
     period: "Apr 2024 – Sep 2025",
+    start: "2024-04",
+    end: "2025-08",
+    line: { gw: 1, label: "1 GW", note: "line in operation" },
     points: [
-      "Responsible for the operation of the 1 GW solar module manufacturing line.",
-      "Managed a team of 10 Assistant Managers and 430 Diploma Trainees & Associates for the operations.",
-      "Focused on coordination, planning & execution of the production plan to meet targets.",
-      "Developed and analysed operational performance metrics — efficiency, equipment utilization and daily OEE monitoring.",
-      "Led a Lean Six Sigma project for cost reduction, engaging cross-functional teams for execution.",
-      "Coordinated with procurement, logistics and warehouse teams for smooth material flow.",
-      "Drove automation initiatives to enhance operational efficiency."
+      "Ran a 1 GW solar module line with 10 assistant managers and 430 diploma trainees and associates.",
+      "Planned and coordinated production to meet targets, with procurement, logistics and warehouse teams keeping material moving.",
+      "Developed and analysed efficiency, equipment utilization and daily OEE metrics.",
+      "Led a Lean Six Sigma cost reduction project across functions.",
+      "Drove automation initiatives on the line."
     ]
   },
   {
+    id: "deputy-manager",
     role: "Deputy Manager",
     company: "Adani Solar",
     period: "Apr 2021 – Mar 2024",
+    start: "2021-04",
+    end: "2024-03",
+    line: { gw: 2, label: "2 GW", note: "PERC line commissioned" },
     points: [
-      "Collaborated with the project team on installation and commissioning of an advanced 2 GW PERC module manufacturing line.",
-      "Led scaling-up of operations and stabilization of processes thereafter.",
-      "Developed ISO-compliant documentation including standardized procedures, work instructions and check sheets.",
-      "Implemented KAIZEN and Poka-Yoke for continuous improvement.",
-      "Performed data analysis to identify root causes and cost-effective solutions.",
-      "Facilitated Quality Circle projects and 5S initiatives."
+      "Worked with the project team to install and commission a 2 GW PERC module line.",
+      "Led the scale-up of operations and stabilized the processes that followed.",
+      "Wrote ISO-compliant procedures, work instructions and check sheets.",
+      "Introduced Kaizen and Poka-Yoke, and facilitated Quality Circle projects and 5S.",
+      "Used data analysis to find root causes and cost-effective fixes."
     ]
   },
   {
+    id: "assistant-manager",
     role: "Assistant Manager",
     company: "Adani Solar",
     period: "Apr 2020 – Mar 2021",
+    start: "2020-04",
+    end: "2021-03",
+    line: { gw: 0.3, label: "300 MW", note: "line in operation" },
     points: [
-      "Led a 300 MW module manufacturing line.",
-      "Managed production of Multi, Mono, Mono PERC and Bi-facial modules per the production plan.",
-      "Ensured smooth production flow by minimizing performance bottlenecks.",
-      "Successfully completed Throughput & Yield improvement projects, BOM consumption optimization and wastage reduction to achieve cost-of-manufacturing targets."
+      "Led a 300 MW line making multi, mono, mono PERC and bifacial modules.",
+      "Kept production flowing by reducing performance bottlenecks.",
+      "Completed throughput, yield, material consumption and wastage projects to reach manufacturing cost targets."
     ]
   },
   {
+    id: "senior-engineer",
     role: "Senior Engineer",
     company: "Adani Solar",
     period: "Mar 2017 – Mar 2020",
+    start: "2017-03",
+    end: "2020-03",
+    line: { gw: 1.2, label: "1.2 GW", note: "line commissioned" },
     points: [
-      "Closely worked with the project team on installation and commissioning of a 1.2 GW solar module manufacturing line.",
-      "Focused on process stabilization and scale-up of production.",
-      "Deployed corrective and preventive measures based on stakeholder feedback.",
-      "Mentored junior engineers and associates on best practices and professional growth."
+      "Worked with the project team to install and commission a 1.2 GW solar module line.",
+      "Focused on process stabilization and production scale-up.",
+      "Put corrective and preventive measures in place from stakeholder feedback.",
+      "Mentored junior engineers and associates."
     ]
   },
   {
+    id: "trainee",
     role: "Graduate Engineer Trainee",
     company: "Adani Solar",
     period: "Aug 2016 – Feb 2017",
+    start: "2016-08",
+    end: "2017-02",
+    line: null,
     points: [
-      "Completed a 26 week extensive training program on Solar Manufacturing Processes during induction.",
-      "Worked with the Project and OEM teams on installation of india's first ever gigawatt scale module manufacturing plant."
+      "Completed a 26-week training program in solar manufacturing processes.",
+      "Worked with project and equipment supplier teams on installing India's first gigawatt-scale module plant."
     ]
   }
 ];
 
-// ----------------------------
-// EDUCATION
-// ----------------------------
+// `images`: one or more screenshots, each with a short caption.
+// `liveUrl`: set it to show an "Open live demo" link.
+export const projects = [
+  {
+    title: "R Grade dashboard",
+    description:
+      "Tracks rejected modules against a target rate, then shows which station and stage they came from.",
+    features: [
+      "Month-to-date and daily R Grade % against target",
+      "Pareto and nested donut breakdowns of rejects",
+      "Rejection by station and stage",
+      "Four-month trend, light and dark themes, PDF export"
+    ],
+    tech: ["Python", "Dash", "Plotly", "Pandas"],
+    images: [
+      { src: rGrade1, width: 1200, height: 673, caption: "Trend and daily view" },
+      { src: rGrade2, width: 1200, height: 543, caption: "Reject breakdown by station" }
+    ],
+    liveUrl: null
+  },
+  {
+    title: "CTM and Pmax analysis",
+    description:
+      "Shows how much power is lost between cell and module, filtered by date, line, cell efficiency and cell make.",
+    features: [
+      "Cumulative CTM % and binning loss %",
+      "Hourly CTM trend with Tdut, Rs, Pmax, Voc and Isc overlays",
+      "Fresh, rework and string rework modules compared",
+      "Binning loss histograms for 585, 590 and 595 W"
+    ],
+    tech: ["Python", "Dash", "Plotly", "NumPy", "SciPy"],
+    images: [
+      { src: ctm1, width: 1200, height: 508, caption: "Hourly CTM trend" },
+      { src: ctm2, width: 1200, height: 547, caption: "Distribution and binning loss" }
+    ],
+    liveUrl: null
+  },
+  {
+    title: "Manufacturing MIS dashboard",
+    description:
+      "Puts production, yield, quality and rejections on one screen for management decisions.",
+    features: [
+      "Hourly throughput",
+      "Yield and rejection analytics",
+      "Shift-wise production",
+      "KPI summary for executives"
+    ],
+    tech: ["Power BI", "SAP", "MES"],
+    images: [{ src: misDashboard, width: 1198, height: 682, caption: "Final quality check report" }],
+    liveUrl: null
+  }
+];
+
+// `thumb` is the picture on the page; `image` is what opens full size.
+export const awards = [
+  {
+    title: "Green Urja and Energy Efficiency Award",
+    date: "2025",
+    detail:
+      "Presented by the Indian Chamber of Commerce to Mundra Solar Energy Ltd., for our throughput improvement project.",
+    image: awardGreenUrja,
+    thumb: awardGreenUrjaThumb
+  },
+  {
+    title: "NQCFI Golden Award",
+    date: "2019",
+    detail: "For best record book and Kaizen.",
+    image: awardNqcfi,
+    thumb: awardNqcfiTeam
+  }
+];
+
+export const awardNote =
+  "My team also won best team of the month four times in a row, for cost saving, rejection control, yield and EHS improvements.";
+
+// Dates are the issue dates printed on the certificates.
+export const certifications = [
+  {
+    title: "ISO 9001:2015 Lead Auditor",
+    issuer: "Bureau Veritas, CQI and IRCA certified course",
+    date: "August 2025",
+    image: certLeadAuditor
+  },
+  {
+    title: "Lean Six Sigma Green Belt",
+    issuer: "ASQ South Asia",
+    date: "January 2024",
+    image: certSixSigma
+  },
+  {
+    title: "Internal Auditor, integrated management systems",
+    issuer: "Four-D Management Consulting. ISO 9001, 14001, 45001 and 50001",
+    date: "August 2023",
+    image: certInternalAuditor
+  }
+];
 
 export const education = [
   {
-    degree: "Bachelor of Engineering : Electrical Engineering",
-    institute: "Gujarat Technological University",
-    period: "Jun 2012 - May 2016"
+    title: "B.E., Electrical Engineering",
+    place: "Shantilal Shah Engineering College, Bhavnagar (Gujarat Technological University)",
+    period: "2012 – 2016"
   },
   {
-    degree: "Young Leader's Program : Executive Education by Adani Group",
-    institute: "Indian Institute of Management - Udaipur",
-    period: "Jul 2024"
+    title: "Young Leader's Program",
+    place: "Indian Institute of Management, Udaipur, with Adani Group",
+    period: "July 2024"
   },
   {
-    degree: "Solar PV Manufacturing Processes",
-    institute: "Adani Power Training & Research Institute (APTRI)",
-    period: "Aug 2016 - Feb 2017"
+    title: "Solar PV Manufacturing Processes",
+    place: "Adani Power Training & Research Institute",
+    period: "2016 – 2017"
   }
 ];
 
-// ----------------------------
-// SKILLS
-// ----------------------------
-
-export const skillCategories = [
-  { icon: "gear", title: "Operations Management" },
-  { icon: "leaf", title: "Lean Manufacturing" },
-  { icon: "target", title: "Project Management" },
-  { icon: "shield", title: "Quality Management" },
-  { icon: "trend", title: "Process Improvement" },
-  { icon: "layers", title: "Resource Optimization" }
-];
-
-export const software = ["MS Office (Advanced)", "SAP", "Minitab", "MES", "Power BI"];
-
-export const languages = ["English", "Hindi", "Gujarati"];
-
-// ----------------------------
-// PROJECTS
-// ----------------------------
-// `image`: leave null to show an icon placeholder until a screenshot is added.
-// `liveUrl`: leave null to hide the "Live Demo" button until it's hosted somewhere.
-
-export const projects = [
-  {
-    title: "Executive Manufacturing MIS Dashboard",
-
-    description:
-      "A premium manufacturing dashboard developed for executive decision-making, enabling real-time monitoring of Production, Yield, Quality, Rejections and Operational KPIs across gigawatt-scale solar module manufacturing lines.",
-
-    features: [
-      "Real-time throughput tracking",
-      "Yield and rejection analytics",
-      "Shift wise production monitoring",
-      "Executive level KPI summaries"
-    ],
-
-    tech: ["Power BI", "SAP", "MES"],
-
-    images: [dashboardImage],
-    liveUrl: null
-  },
-  {
-    title: "R Grade MIS Dashboard",
-
-    description:
-      "An executive-grade Dashboard for real time monitoring of R-Grade (rejection) performance across a solar module manufacturing line, with live theming, drill-down Pareto and station-wise reject analysis against a defined target rate.",
-
-    features: [
-      "MTD & daily R-Grade % vs target tracking",
-      "Pareto & nested donut reject breakdowns",
-      "Station and stage-wise rejection analysis",
-      "4-month trend and weekly split views",
-      "Light / dark theme toggle with PDF export"
-    ],
-
-    tech: ["Python", "Dash", "Plotly", "Pandas"],
-
-    images: [rGradeImage1, rGradeImage2],
-    liveUrl: null
-  },
-  {
-    title: "CTM / Pmax monitoring / Analysis Dashboard",
-
-    description:
-      "An interactive cell to module (CTM) performance and power loss analysis tool, filtering live by date, line, cell efficiency and cell make to surface binning loss, power distribution and hourly process trends.",
-
-    features: [
-      "Cumulative CTM % and binning loss % KPIs",
-      "Bin-class distribution table (Actual % by bin)",
-      "Hourly CTM trend with Tdut / Rs / Pmax / Voc / Isc overlays",
-      "Pmax & CTM scatter plot comparison - Fresh vs Rework vs String Rework modules",
-      "585W / 590W / 595W binning loss histograms"
-    ],
-
-    tech: ["Python", "Dash", "Plotly", "NumPy", "SciPy"],
-
-    images: [ctmImage1, ctmImage2],
-    liveUrl: null
-  }
-];
-
-// ----------------------------
-// CERTIFICATIONS
-// ----------------------------
-
-export const certifications = [
-  { title: "IMS 9001:2015 Lead Auditor", date: "August 2025", image: certIMS },
-  { title: "Six Sigma Green Belt", date: "March 2024", image: certSixSigma },
-  { title: "Certified Internal IMS Auditor", date: "January 2024", image: certInternalAuditor }
-];
-
-// ----------------------------
-// ACHIEVEMENTS
-// ----------------------------
-
-export const achievements = [
-  {
-    title: "Green Urja & Energy Efficiency Award 2025",
-    description:
-      "Received the prestigious 5th Green Urja & Energy Efficiency Award, presented by the Indian Chamber of Commerce, for the Throughput Improvement Project.",
-    image: achGreenUrja
-  },
-  {
-    title: "Golden Award — NQCFI 2019",
-    description:
-      "Awarded the Golden Award for Best Record Book & Kaizen for outstanding continuous improvement initiatives.",
-    image: achGoldenAward
-  }
+export const skills = [
+  { title: "Data and dashboards", items: ["Python", "Pandas", "NumPy", "SciPy", "Dash", "Plotly", "Power BI"] },
+  { title: "Factory systems", items: ["SAP", "MES", "Minitab", "MS Office (advanced)"] },
+  { title: "Operations", items: ["Operations management", "Project management", "Resource optimization", "Commissioning and ramp-up"] },
+  { title: "Improvement", items: ["Lean manufacturing", "Six Sigma", "Kaizen", "Poka-Yoke", "OEE", "Root cause analysis", "CAPA", "SPC"] },
+  { title: "Languages", items: ["English", "Hindi", "Gujarati"] }
 ];
